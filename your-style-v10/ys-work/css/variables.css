@@ -1,0 +1,23 @@
+/* variables.css — barcha ranglar, shriftlar, oraliqlar shu yerda.
+   Dizaynni o'zgartirmoqchi bo'lsangiz, avval shu faylga qarang. */
+:root {
+  --bg: #14110f;          /* eng to'q fon */
+  --bg-2: #1c1815;        /* ikkinchi fon */
+  --surface: #241f1b;     /* kartalar */
+  --line: rgba(216, 195, 165, 0.14);
+  --text: #f1e7d6;        /* asosiy matn (cream) */
+  --muted: #b9a98f;       /* ikkinchi darajali matn */
+  --bronze: #d8a878;      /* asosiy aksent */
+  --bronze-2: #b9895a;
+  --cream: #f4ebdd;       /* och bo'lim fon */
+  --ink: #2b2420;         /* och bo'limdagi matn */
+
+  --font-serif: "Cormorant Garamond", "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --radius: 14px;
+  --radius-lg: 22px;
+  --container: 1180px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --header-h: 72px;
+}

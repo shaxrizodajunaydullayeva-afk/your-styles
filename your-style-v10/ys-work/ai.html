@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI — Your Style</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/app.css" />
+  <link rel="stylesheet" href="css/ai.css" />
+</head>
+<body data-page="ai" data-title-key="meta.ai">
+  <div id="site-header"></div>
+  <main>
+    <section class="page-hero"><div class="container">
+      <p class="eyebrow" data-i18n="ai.eyebrow">AI</p>
+      <h1 data-i18n="ai.title">AI interior assistant</h1>
+      <p data-i18n="ai.sub">Ask about styles, colors and layouts.</p>
+    </div></section>
+    <section class="section"><div class="container ai-wrap">
+      <aside class="ai-finder">
+        <h2 data-i18n="ai.finderTitle">Style finder</h2>
+        <p data-i18n="ai.finderSub">Choose three things and get style ideas.</p>
+        <label><span data-i18n="ai.room">Room</span><select id="fRoom"></select></label>
+        <label><span data-i18n="ai.size">Size</span><select id="fSize"></select></label>
+        <label><span data-i18n="ai.mood">Mood</span><select id="fMood"></select></label>
+        <button type="button" class="btn btn--primary btn--sm" id="fGo"><span data-i18n="ai.findBtn">Suggest styles</span></button>
+        <div class="ai-quick"><p data-i18n="ai.quickTitle">Try asking</p><div id="aiQuick"></div></div>
+      </aside>
+      <div class="ai-chat">
+        <div class="ai-log" id="aiLog" aria-live="polite"></div>
+        <p class="ai-status" id="aiStatus" role="status"></p>
+        <form class="ai-form" id="aiForm" autocomplete="off">
+          <textarea id="aiInput" rows="1" maxlength="1000" data-i18n-ph="ai.placeholder" placeholder="Write your question…" required></textarea>
+          <button type="submit" class="btn btn--primary btn--sm" id="aiSend"><span data-i18n="ai.send">Send</span></button>
+        </form>
+        <p class="ai-note"><span id="aiRemain"></span> <span data-i18n="ai.disclaimer">AI can make mistakes.</span> <button type="button" class="linklike" id="aiClear" data-i18n="ai.clear">Clear chat</button></p>
+      </div>
+    </div></section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/layout.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/data/advice.js"></script>
+  <script type="module" src="js/header-auth.js"></script>
+  <script type="module" src="js/ai.js"></script>
+</body>
+</html>

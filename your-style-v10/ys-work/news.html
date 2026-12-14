@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News — Your Style</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body data-page="news" data-title-key="meta.news">
+  <div id="site-header"></div>
+  <main>
+    <section class="page-hero"><div class="container">
+      <p class="eyebrow" data-i18n="newspage.eyebrow">Eyebrow</p>
+      <h1 data-i18n="newspage.title">Title</h1>
+      <p data-i18n="newspage.sub">Subtitle</p>
+    </div></section>
+    <section class="section"><div class="container">
+      <div class="notice" data-i18n="ui.sampleNote">Sample editorial for demonstration. It is not real news.</div>
+
+      <div class="grid grid--3" id="grid"></div>
+    </div></section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/layout.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/data/news.js"></script>
+  <script src="js/data/tr-uz.js"></script>
+  <script src="js/data/tr-ru.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/i18n.js"></script>
+  <script type="module" src="js/header-auth.js"></script>
+</body>
+</html>

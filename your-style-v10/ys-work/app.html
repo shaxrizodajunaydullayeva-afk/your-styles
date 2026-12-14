@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Style</title>
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body class="app-body is-checking" data-page="app" data-title-key="meta.app">
+  <div class="app">
+    <!-- Yon panel (sidebar) -->
+    <aside class="side" id="side" aria-label="Main">
+      <a href="app.html" class="logo side__logo" aria-label="Your Style"><span class="logo__mark">Y</span><span class="logo__text">Your Style</span></a>
+      <nav class="side__nav" id="sideNav"></nav>
+      <div class="premium">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></svg>
+        <h4 data-i18n="app.premium">Upgrade to Premium</h4>
+        <p data-i18n="app.premiumText">Unlock more features</p>
+        <button type="button" class="btn btn--primary btn--sm" data-soon data-i18n="app.soon">Coming soon</button>
+      </div>
+    </aside>
+    <div class="side-backdrop" id="sideBackdrop"></div>
+
+    <div class="main">
+      <!-- Tepa panel -->
+      <header class="top">
+        <button type="button" class="top__burger" id="sideBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <nav class="top__nav" aria-label="Quick">
+          <a href="app.html" class="is-active" data-i18n="nav.home">Home</a>
+          <a href="styles.html" data-i18n="nav.styles">Styles</a>
+          <a href="colors.html" data-i18n="nav.colors">Colors</a>
+          <a href="gallery.html" data-i18n="nav.gallery">Inspiration</a>
+          <a href="news.html" data-i18n="nav.news">News</a>
+          <a href="videos.html" data-i18n="nav.videos">Videos</a>
+        </nav>
+        <div class="search" id="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input type="search" id="searchInput" data-i18n-ph="app.search" placeholder="Search anything…" autocomplete="off" aria-label="Search" />
+          <div class="search__results" id="searchResults" hidden></div>
+        </div>
+        <div class="lang" id="lang">
+          <button class="lang__btn" id="langBtn" aria-haspopup="true" aria-expanded="false"><span id="langCurrent">UZ</span>
+            <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+          <ul class="lang__menu" id="langMenu">
+            <li><button data-lang="uz">O‘zbekcha</button></li><li><button data-lang="ru">Русский</button></li><li><button data-lang="en">English</button></li>
+          </ul>
+        </div>
+        <a href="profile.html" class="avatar" id="avatar" aria-label="Profile" title="Profile">?</a>
+      </header>
+
+      <main class="content">
+        <section class="dash-welcome dash-reveal" aria-labelledby="dashWelcomeTitle">
+          <div class="dash-welcome__visual" id="dashHeroVisual" aria-hidden="true"></div>
+          <div class="dash-welcome__content">
+            <p class="dash-eyebrow" data-i18n="dash.eyebrow">YOUR STYLE / PRIVATE WORKSPACE</p>
+            <h1 id="dashWelcomeTitle"><span data-i18n="dash.welcomeTitle">Welcome back,</span> <strong id="dashUserName">there</strong></h1>
+            <p class="dash-welcome__sub" data-i18n="dash.welcomeSub">Let's create something extraordinary today.</p>
+            <p class="dash-date"><span class="dash-date__mark" aria-hidden="true"></span><time id="dashDate"></time></p>
+            <div class="dash-welcome__actions">
+              <button class="btn btn--primary" type="button" data-open-project><span data-i18n="dash.startProject">Start new design</span><span aria-hidden="true">↗</span></button>
+              <a class="btn btn--ghost" href="gallery.html" data-i18n="dash.exploreInspiration">Explore inspiration</a>
+            </div>
+          </div>
+          <span class="dash-welcome__index" aria-hidden="true">01 <i></i> 04</span>
+        </section>
+
+        <section class="dash-stats" aria-label="Dashboard statistics">
+          <article class="dash-stat"><span class="dash-stat__icon" aria-hidden="true">◇</span><strong data-stat="projects">0</strong><span data-i18n="dash.totalProjects">Total projects</span></article>
+          <article class="dash-stat"><span class="dash-stat__icon" aria-hidden="true">⌑</span><strong data-stat="designs">0</strong><span data-i18n="dash.savedDesigns">Saved designs</span></article>
+          <article class="dash-stat"><span class="dash-stat__icon" aria-hidden="true">✳</span><strong data-stat="styles">0</strong><span data-i18n="dash.favoriteStyles">Favorite styles</span></article>
+          <article class="dash-stat"><span class="dash-stat__icon" aria-hidden="true">◷</span><strong data-stat="activity">0</strong><span data-i18n="dash.recentActivity">Recent activity</span></article>
+        </section>
+
+        <section class="dash-section dash-reveal" aria-labelledby="quickActionsTitle">
+          <div class="dash-section__heading"><div><p class="dash-eyebrow" data-i18n="dash.workspaceLabel">YOUR WORKSPACE</p><h2 id="quickActionsTitle" data-i18n="dash.quickTitle">A considered place to begin</h2></div><p data-i18n="dash.quickSub">Your most useful tools, close at hand.</p></div>
+          <div class="dash-actions">
+            <a class="dash-action dash-action--featured" href="ai.html"><span class="dash-action__icon" aria-hidden="true">✧</span><span class="dash-action__title" data-i18n="dash.actionAI">AI interior designer</span><span class="dash-action__desc" data-i18n="dash.actionAIDesc">Explore a new way to imagine your room.</span><span class="dash-action__status" data-i18n="ai.badge">New</span></a>
+            <button class="dash-action" type="button" data-open-project><span class="dash-action__icon" aria-hidden="true">＋</span><span class="dash-action__title" data-i18n="dash.actionProject">Create a project</span><span class="dash-action__desc" data-i18n="dash.actionProjectDesc">Give your next idea a place to grow.</span><span class="dash-action__arrow" aria-hidden="true">↗</span></button>
+            <a class="dash-action" href="styles.html"><span class="dash-action__icon" aria-hidden="true">⌂</span><span class="dash-action__title" data-i18n="dash.actionStyles">Explore design styles</span><span class="dash-action__desc" data-i18n="dash.actionStylesDesc">Find a visual language for your space.</span><span class="dash-action__arrow" aria-hidden="true">↗</span></a>
+            <a class="dash-action" href="colors.html"><span class="dash-action__icon" aria-hidden="true">◉</span><span class="dash-action__title" data-i18n="dash.actionColors">Discover color palettes</span><span class="dash-action__desc" data-i18n="dash.actionColorsDesc">Build a palette with feeling and purpose.</span><span class="dash-action__arrow" aria-hidden="true">↗</span></a>
+            <a class="dash-action" href="gallery.html"><span class="dash-action__icon" aria-hidden="true">▧</span><span class="dash-action__title" data-i18n="dash.actionGallery">Browse inspiration</span><span class="dash-action__desc" data-i18n="dash.actionGalleryDesc">Collect details worth remembering.</span><span class="dash-action__arrow" aria-hidden="true">↗</span></a>
+            <a class="dash-action dash-action--unavailable" href="#" data-soon><span class="dash-action__icon" aria-hidden="true">▦</span><span class="dash-action__title" data-i18n="dash.actionPlanner">Room planner</span><span class="dash-action__desc" data-i18n="dash.actionPlannerDesc">A planning canvas for a future update.</span><span class="dash-action__status" data-i18n="dash.comingSoon">Coming soon</span></a>
+          </div>
+        </section>
+
+        <section class="dash-section dash-reveal" aria-labelledby="projectsTitle">
+          <div class="dash-section__heading dash-section__heading--actions"><div><p class="dash-eyebrow" data-i18n="dash.personalLabel">MADE BY YOU</p><h2 id="projectsTitle" data-i18n="dash.projectsTitle">Your projects</h2></div><div class="dash-heading__actions"><button class="dash-text-button" id="projectsToggle" type="button" data-i18n="dash.viewAll" hidden>View all</button><button class="btn btn--primary btn--sm" type="button" data-open-project><span data-i18n="dash.newProject">New project</span><span aria-hidden="true">＋</span></button></div></div>
+          <div class="dash-projects" id="projectGrid"></div>
+          <div class="dash-empty" id="projectsEmpty" hidden><span class="dash-empty__symbol" aria-hidden="true">◇</span><h3 data-i18n="dash.emptyProjects">A blank page, full of possibility.</h3><p data-i18n="dash.emptyProjectsSub">Your projects will live here when you create one.</p><button class="btn btn--ghost btn--sm" type="button" data-open-project><span data-i18n="dash.createFirst">Create your first project</span><span aria-hidden="true">↗</span></button></div>
+          <p class="dash-storage-note" data-i18n="dash.localNote">Projects and saved items are stored in this browser for your account.</p>
+        </section>
+
+        <section class="dash-section dash-reveal" aria-labelledby="stylesTitle">
+          <div class="dash-section__heading dash-section__heading--actions"><div><p class="dash-eyebrow" data-i18n="dash.curatedLabel">A CURATED EDIT</p><h2 id="stylesTitle" data-i18n="dash.stylesTitle">Find your design language</h2></div><a class="dash-text-button" href="styles.html"><span data-i18n="dash.viewStyles">All styles</span><span aria-hidden="true">↗</span></a></div>
+          <div class="dash-style-grid" id="styleGrid"></div>
+        </section>
+
+        <section class="dash-section dash-reveal" aria-labelledby="inspirationTitle">
+          <div class="dash-section__heading dash-section__heading--actions"><div><p class="dash-eyebrow" data-i18n="dash.curatedLabel">A CURATED EDIT</p><h2 id="inspirationTitle" data-i18n="dash.inspirationTitle">Spaces to return to</h2></div><a class="dash-text-button" href="gallery.html"><span data-i18n="dash.viewGallery">Explore gallery</span><span aria-hidden="true">↗</span></a></div>
+          <div class="dash-inspiration-grid" id="inspirationGrid"></div>
+        </section>
+
+        <section class="dash-bottom-grid dash-reveal">
+          <div class="dash-section dash-section--compact" aria-labelledby="activityTitle"><div class="dash-section__heading"><div><p class="dash-eyebrow" data-i18n="dash.personalLabel">MADE BY YOU</p><h2 id="activityTitle" data-i18n="dash.activityTitle">Recent activity</h2></div></div><div class="dash-activity" id="activityList"></div><div class="dash-empty dash-empty--small" id="activityEmpty" hidden><p data-i18n="dash.emptyActivity">Your design journey will appear here as you go.</p></div></div>
+          <div class="dash-section dash-section--compact" aria-labelledby="savedTitle"><div class="dash-section__heading"><div><p class="dash-eyebrow" data-i18n="dash.personalLabel">MADE BY YOU</p><h2 id="savedTitle" data-i18n="dash.savedTitle">Saved designs</h2></div></div><div class="dash-saved" id="savedDesigns"></div><div class="dash-empty dash-empty--small" id="savedEmpty" hidden><p data-i18n="dash.emptySaved">Save a gallery idea to keep it close.</p><a class="dash-text-button" href="gallery.html"><span data-i18n="dash.viewGallery">Explore gallery</span><span aria-hidden="true">↗</span></a></div></div>
+        </section>
+
+        <section class="dash-tool-note" id="aiCard" aria-labelledby="aiTitle"><span class="dash-tool-note__mark" aria-hidden="true">✧</span><div><p class="dash-eyebrow" data-i18n="ai.badge">New</p><h2 id="aiTitle" data-i18n="app.aiTitle">AI Interior Designer</h2><p data-i18n="app.aiText">Upload a photo of your room and get AI-powered design ideas.</p></div><a href="ai.html" class="dash-text-button"><span data-i18n="ai.open">Ask the AI</span><span aria-hidden="true">↗</span></a></section>
+
+        <div id="featuresRoot" hidden></div>
+
+        <footer class="a-foot"><span>© <span id="yr"></span> Your Style · <span data-i18n="footer.rights">All rights reserved.</span></span><span class="a-foot__links"><a href="articles.html" data-i18n="nav.articles">Articles</a><a href="videos.html" data-i18n="nav.videos">Videos</a></span></footer>
+      </main>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog class="dash-dialog" id="projectDialog" aria-labelledby="projectDialogTitle">
+    <form class="dash-dialog__form" id="projectForm">
+      <button class="dash-dialog__close" type="button" data-close-dialog aria-label="Close">×</button>
+      <p class="dash-eyebrow" data-i18n="dash.personalLabel">MADE BY YOU</p>
+      <h2 id="projectDialogTitle" data-i18n="dash.createDialogTitle">Start a new project</h2>
+      <p class="dash-dialog__intro" data-i18n="dash.projectDialogSub">Give your idea a name and choose a reference to begin.</p>
+      <label class="dash-field"><span data-i18n="dash.projectName">Project name</span><input id="projectName" name="name" type="text" maxlength="80" required autocomplete="off" /></label>
+      <div class="dash-field-row"><label class="dash-field"><span data-i18n="dash.room">Room</span><select id="projectRoom" name="room" required><option value="living" data-i18n="room.living">Living room</option><option value="kitchen" data-i18n="room.kitchen">Kitchen</option><option value="bedroom" data-i18n="room.bedroom">Bedroom</option><option value="bathroom" data-i18n="room.bathroom">Bathroom</option><option value="dining" data-i18n="room.dining">Dining room</option><option value="space" data-i18n="room.space">Other space</option></select></label><label class="dash-field"><span data-i18n="dash.style">Style</span><select id="projectStyle" name="style" required></select></label></div>
+      <label class="dash-field"><span data-i18n="dash.reference">Inspiration reference</span><select id="projectReference" name="reference" required></select></label>
+      <p class="dash-dialog__error" id="projectFormError" role="status" hidden></p>
+      <div class="dash-dialog__actions"><button class="btn btn--ghost btn--sm" type="button" data-close-dialog data-i18n="dash.cancel">Cancel</button><button class="btn btn--primary btn--sm" type="submit"><span data-i18n="dash.saveProject">Create project</span><span aria-hidden="true">↗</span></button></div>
+    </form>
+  </dialog>
+
+  <dialog class="dash-dialog dash-dialog--view" id="projectViewDialog" aria-labelledby="projectViewTitle"><div id="projectDetails"></div><button class="dash-dialog__close" type="button" data-close-dialog aria-label="Close">×</button></dialog>
+
+  <script src="js/ui.js"></script>
+  <script src="js/data/gallery.js"></script>
+  <script src="js/data/articles.js"></script>
+  <script src="js/data/videos.js"></script>
+  <script src="js/data/news.js"></script>
+  <script src="js/data/colors.js"></script>
+  <script src="js/data/furniture.js"></script>
+  <script src="js/data/tr-uz.js"></script>
+  <script src="js/data/tr-ru.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/i18n.js"></script>
+  <script type="module" src="js/app-auth.js"></script>
+  <script type="module" src="js/features.js"></script>
+</body>
+</html>

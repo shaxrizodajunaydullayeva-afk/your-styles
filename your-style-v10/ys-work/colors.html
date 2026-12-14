@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Color Psychology — Your Style</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body data-page="colors" data-title-key="meta.colors">
+  <div id="site-header"></div>
+  <main>
+    <section class="page-hero"><div class="container">
+      <p class="eyebrow" data-i18n="colorspage.eyebrow">Color Psychology</p>
+      <h1 data-i18n="colorspage.title">How color shapes a room</h1>
+      <p data-i18n="colorspage.sub">Sub</p>
+    </div></section>
+    <section class="section"><div class="container">
+      <p class="disclaimer" data-i18n="colorspage.note">Note</p>
+      <div class="color-grid" id="colorGrid"></div>
+    </div></section>
+    <section class="section section--alt"><div class="container">
+      <header class="section__head reveal"><div><h2 class="section__title" data-i18n="colorspage.palettes">Palettes to start with</h2></div></header>
+      <div class="grid grid--3" id="paletteGrid"></div>
+    </div></section>
+    <section class="section"><div class="container container--narrow">
+      <header class="section__head reveal"><div><h2 class="section__title" data-i18n="colorspage.tips">Five tips for choosing colors</h2></div></header>
+      <ol class="tip-list" id="tipList"></ol>
+    </div></section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/layout.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/data/colors.js"></script>
+  <script src="js/data/tr-uz.js"></script>
+  <script src="js/data/tr-ru.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/i18n.js"></script>
+  <script type="module" src="js/header-auth.js"></script>
+</body>
+</html>

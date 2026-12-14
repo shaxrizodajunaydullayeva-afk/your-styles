@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design Styles — Your Style</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body data-title-key="meta.styles">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n="stylespage.eyebrow">Design Styles</p>
+        <h1 data-i18n="stylespage.title">Find the style that feels like you</h1>
+        <p data-i18n="stylespage.sub">Nine interior styles explained simply: what defines them, which colors and materials they use, and who they suit.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="style-grid" id="styleGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <!-- Uslub tafsilotlari oynasi -->
+  <div class="modal" id="styleModal" role="dialog" aria-modal="true" aria-labelledby="mTitle" aria-hidden="true">
+    <div class="modal__box">
+      <button class="modal__close" id="modalClose" type="button" aria-label="Close">×</button>
+      <div class="img-slot modal__img" id="mImg"></div>
+      <div class="modal__content">
+        <h2 id="mTitle"></h2>
+        <p id="mDesc"></p>
+        <h3 data-i18n="stylespage.features">Key features</h3>
+        <ul id="mFeatures"></ul>
+        <h3 data-i18n="stylespage.palette">Typical colors</h3>
+        <div class="modal__colors" id="mColors"></div>
+        <h3 data-i18n="stylespage.materials">Materials</h3>
+        <p id="mMaterials"></p>
+        <div class="modal__actions"><a href="index.html#ai" class="btn btn--primary btn--sm"><span data-i18n="stylespage.try">Try this style with AI</span></a></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/layout.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/styles.js"></script>
+  <script src="js/i18n.js"></script>
+  <script type="module" src="js/header-auth.js"></script>
+</body>
+</html>

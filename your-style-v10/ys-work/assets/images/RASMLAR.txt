@@ -1,0 +1,24 @@
+RASMLAR QAYERDAN OLINADI VA QANDAY QO'YILADI
+=============================================
+1) unsplash.com yoki pexels.com ga kiring (bepul, mualliflik huquqi muammosiz).
+2) Qidiruvga yozing: "modern living room interior", "cozy beige living room", "bedroom interior", "kitchen interior", "home office interior".
+3) Rasmni yuklab oling (Download).
+4) Nomini AYNAN quyidagicha o'zgartirib, SHU papkaga (assets/images) qo'ying:
+
+hero.jpg            katta bosh rasm: iliq, qorong'i mehmonxona (eng muhimi!)
+about-1.jpg         "Biz haqimizda" katta rasm
+about-2.jpg         "Biz haqimizda" kichik rasm
+style-modern.jpg  style-minimalism.jpg  style-scandinavian.jpg
+style-classic.jpg style-industrial.jpg  style-japandi.jpg     (uslublar)
+colors.jpg          ranglar bo'limi foni
+g1.jpg ... g8.jpg   galereya (g2 - tik/vertikal rasm yaxshi)
+n1.jpg n2.jpg n3.jpg  yangiliklar
+
+Bo'sh qolgan joylarda sayt chiroyli gradient ko'rsatadi, xato bermaydi.
+Tayyor qidiruv havolalari:
+https://unsplash.com/s/photos/modern-living-room
+https://unsplash.com/s/photos/beige-living-room
+https://unsplash.com/s/photos/bedroom-interior
+https://unsplash.com/s/photos/kitchen-interior
+https://unsplash.com/s/photos/home-office-interior
+https://unsplash.com/s/photos/scandinavian-interior

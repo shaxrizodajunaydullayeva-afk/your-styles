@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Style</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body class="auth-page" data-page="profile">
+  <header class="auth-top">
+    <a href="index.html" class="logo" aria-label="Your Style"><span class="logo__mark">Y</span><span class="logo__text">Your Style</span></a>
+    <div class="auth-top__right">
+      <a href="index.html" class="auth-back" data-i18n="auth.back">← Back to home</a>
+      <div class="lang-mini"><button data-lang="uz">UZ</button><button data-lang="ru">RU</button><button data-lang="en">EN</button></div>
+    </div>
+  </header>
+
+  <main class="auth-wrap">
+    <section class="auth-card">
+      <h1 data-i18n="auth.profile.title">My profile</h1>
+      <p class="sub"></p>
+      <div id="profileBox" hidden>
+        <div class="profile-row" id="profileEmailRow"><span data-i18n="auth.email">Email</span><strong id="pEmail"></strong></div>
+        <div class="profile-row"><span data-i18n="auth.profile.role">Role</span><strong id="pRole"></strong></div>
+        <div class="profile-row"><span data-i18n="auth.profile.since">Member since</span><strong id="pSince"></strong></div>
+        <div class="profile-stats">
+          <div><strong id="sPosts">–</strong><span data-i18n="auth.profile.posts">Posts</span></div>
+          <div><strong id="sPlans">–</strong><span data-i18n="auth.profile.plans">Room plans</span></div>
+          <div><strong id="sMoods">–</strong><span data-i18n="auth.profile.moods">Moodboards</span></div>
+          <div><strong id="sBudgets">–</strong><span data-i18n="auth.profile.budgets">Budgets</span></div>
+        </div>
+        <a href="admin.html" class="btn btn--primary btn--block" id="adminLink" hidden style="margin-top:18px"><span data-i18n="auth.profile.admin">Open admin panel</span></a>
+        <form class="auth-form" id="authForm" novalidate style="margin-top:22px">
+          <div class="field"><label for="fullName" data-i18n="auth.name">Full name</label><input type="text" id="fullName" maxlength="100" autocomplete="name" /></div>
+          <p class="auth-msg" id="authMsg" role="status"></p>
+          <button class="btn btn--primary btn--block" id="submitBtn" type="submit"><span data-i18n="auth.profile.save">Save</span></button>
+        </form>
+        <button class="btn btn--ghost btn--block btn--outline-sm" id="logoutBtn" type="button"><span data-i18n="auth.logout">Log out</span></button>
+      </div>
+    </section>
+  </main>
+  <script src="js/layout.js"></script>
+  <script src="js/i18n.js"></script>
+  <script type="module" src="js/header-auth.js"></script>
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>
